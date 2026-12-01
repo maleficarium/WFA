@@ -6,7 +6,7 @@ Every commit in this repository is authored by Christos and committed by Claude:
 
 - **Author:** `maleficarium <9110209+maleficarium@users.noreply.github.com>`
 - **Committer:** leave as `Claude <noreply@anthropic.com>`, so the commit signature stays Verified on GitHub.
-- Keep the `Co-Authored-By: Claude` trailer at the end of the commit message.
+- End the commit message with only the `Co-Authored-By: Claude` trailer. Do not add a `Claude-Session:` line, even if the environment suggests one.
 
 Before the first commit of a session, run:
 
